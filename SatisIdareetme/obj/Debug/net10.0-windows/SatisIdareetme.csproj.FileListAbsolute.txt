@@ -1,0 +1,16 @@
+C:\Users\User\Downloads\SatisIdareetme_son\SatisIdareetme\bin\Debug\net10.0-windows\SatisIdareetme.exe
+C:\Users\User\Downloads\SatisIdareetme_son\SatisIdareetme\bin\Debug\net10.0-windows\SatisIdareetme.deps.json
+C:\Users\User\Downloads\SatisIdareetme_son\SatisIdareetme\bin\Debug\net10.0-windows\SatisIdareetme.runtimeconfig.json
+C:\Users\User\Downloads\SatisIdareetme_son\SatisIdareetme\bin\Debug\net10.0-windows\SatisIdareetme.runtimeconfig.dev.json
+C:\Users\User\Downloads\SatisIdareetme_son\SatisIdareetme\bin\Debug\net10.0-windows\SatisIdareetme.dll
+C:\Users\User\Downloads\SatisIdareetme_son\SatisIdareetme\bin\Debug\net10.0-windows\SatisIdareetme.pdb
+C:\Users\User\Downloads\SatisIdareetme_son\SatisIdareetme\obj\Debug\net10.0-windows\SatisIdareetme.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Downloads\SatisIdareetme_son\SatisIdareetme\obj\Debug\net10.0-windows\SatisIdareetme.AssemblyInfoInputs.cache
+C:\Users\User\Downloads\SatisIdareetme_son\SatisIdareetme\obj\Debug\net10.0-windows\SatisIdareetme.AssemblyInfo.cs
+C:\Users\User\Downloads\SatisIdareetme_son\SatisIdareetme\obj\Debug\net10.0-windows\SatisIdareetme.csproj.CoreCompileInputs.cache
+C:\Users\User\Downloads\SatisIdareetme_son\SatisIdareetme\obj\Debug\net10.0-windows\SatisIdareetme.dll
+C:\Users\User\Downloads\SatisIdareetme_son\SatisIdareetme\obj\Debug\net10.0-windows\refint\SatisIdareetme.dll
+C:\Users\User\Downloads\SatisIdareetme_son\SatisIdareetme\obj\Debug\net10.0-windows\SatisIdareetme.pdb
+C:\Users\User\Downloads\SatisIdareetme_son\SatisIdareetme\obj\Debug\net10.0-windows\SatisIdareetme.genruntimeconfig.cache
+C:\Users\User\Downloads\SatisIdareetme_son\SatisIdareetme\obj\Debug\net10.0-windows\ref\SatisIdareetme.dll
+C:\Users\User\Downloads\SatisIdareetme_son\SatisIdareetme\obj\Debug\net10.0-windows\SatisIda.95F04EFF.Up2Date
